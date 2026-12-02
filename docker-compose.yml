@@ -1,0 +1,7 @@
+# Alternativa ao "docker run": docker compose up
+services:
+  elasticmq:
+    image: softwaremill/elasticmq-native
+    ports:
+      - "9324:9324"   # API compatível com SQS
+      - "9325:9325"   # painel web (http://localhost:9325)

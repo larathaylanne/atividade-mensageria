@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+attrs-guias-com-dlq.json
+elasticmq-server.jar
