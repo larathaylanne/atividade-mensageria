@@ -144,9 +144,3 @@ No síncrono, o hospital chama o serviço de guias e fica esperando a resposta; 
 | `evidencias/04-dois-consumidores.png` | os dois consumidores (PIDs diferentes) dividindo as mensagens |
 | `evidencias/04-consumidor-A.txt` / `04-consumidor-B.txt` | log de cada consumidor no teste 2 |
 | `evidencias/resumo-dois-consumidores.txt` | quantas guias cada consumidor gerou |
-
-## Uso de IA
-
-- **Ferramenta:** Claude (Anthropic).
-- **Finalidade:** ajudar a organizar o repositório (scripts de criação da fila e da DLQ, script `rodar_tudo` que automatiza os testes e salva as evidências, pequenas melhorias no código do enunciado como horário e PID nos logs) e revisar a redação do README e das respostas.
-- **Como validei:** rodei tudo no meu computador seguindo este README, conferi nos prints que as 20 guias foram geradas, que a mensagem inválida voltou a cada 15 s com `ApproximateReceiveCount` subindo e que os dois consumidores dividiram o trabalho; confirmei as afirmações sobre ordem, visibility timeout e DLQ na documentação do Amazon SQS e revisei as respostas com as minhas palavras.
