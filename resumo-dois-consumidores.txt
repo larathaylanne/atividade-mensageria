@@ -1,0 +1,4 @@
+﻿Teste 2 (dois consumidores) - 01/12/2026 22:10
+Consumidor A gerou 9 guias
+Consumidor B gerou 11 guias
+Total: 20 (esperado 20)

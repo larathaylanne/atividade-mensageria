@@ -1,0 +1,22 @@
+﻿enviado {'requisicaoId': 'R-001', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-002', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-003', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-004', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-005', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-006', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-007', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-008', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-009', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-010', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-011', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-012', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-013', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-014', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-015', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-016', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-017', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-018', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-019', 'hospital': 'H-Recife'}
+enviado {'requisicaoId': 'R-020', 'hospital': 'H-Recife'}
+enviado (inválido) {'hospital': 'H-Recife'}
+21 mensagens enviadas para guias
